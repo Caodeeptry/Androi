@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#1E0F35"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <View
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center"
+        android:layout_marginBottom="24dp"
+        android:background="#40FFFFFF" />
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="4"
+        android:rowCount="1"
+        android:alignmentMode="alignMargins"
+        android:layout_marginBottom="24dp">
+
+        <LinearLayout android:id="@+id/layoutAddMeal" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:orientation="vertical" android:gravity="center" android:clickable="true" android:focusable="true" android:background="?attr/selectableItemBackground">
+            <com.google.android.material.card.MaterialCardView android:layout_width="56dp" android:layout_height="56dp" app:cardBackgroundColor="#FFD54F" app:cardCornerRadius="16dp" app:cardElevation="0dp">
+                <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:padding="12dp" android:src="@android:drawable/ic_menu_search" app:tint="#000000"/>
+            </com.google.android.material.card.MaterialCardView>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Ghi lại bữa ăn" android:textColor="@color/white" android:textSize="10sp" android:gravity="center" android:layout_marginTop="8dp"/>
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/layoutScanBarcode" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:orientation="vertical" android:gravity="center" android:clickable="true" android:focusable="true" android:background="?attr/selectableItemBackground">
+            <com.google.android.material.card.MaterialCardView android:layout_width="56dp" android:layout_height="56dp" app:cardBackgroundColor="#64B5F6" app:cardCornerRadius="16dp" app:cardElevation="0dp">
+                <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:padding="12dp" android:src="@android:drawable/ic_menu_camera" app:tint="#FFFFFF"/>
+            </com.google.android.material.card.MaterialCardView>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Quét mã vạch" android:textColor="@color/white" android:textSize="10sp" android:gravity="center" android:layout_marginTop="8dp"/>
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/layoutRecognizeFood" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:orientation="vertical" android:gravity="center" android:clickable="true" android:focusable="true" android:background="?attr/selectableItemBackground">
+            <com.google.android.material.card.MaterialCardView android:layout_width="56dp" android:layout_height="56dp" app:cardBackgroundColor="#81C784" app:cardCornerRadius="16dp" app:cardElevation="0dp">
+                <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:padding="12dp" android:src="@android:drawable/ic_menu_edit" app:tint="#FFFFFF"/>
+            </com.google.android.material.card.MaterialCardView>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Nhận diện món ăn" android:textColor="@color/white" android:textSize="10sp" android:gravity="center" android:layout_marginTop="8dp"/>
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/layoutVoiceRecord" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:orientation="vertical" android:gravity="center" android:clickable="true" android:focusable="true" android:background="?attr/selectableItemBackground">
+            <com.google.android.material.card.MaterialCardView android:layout_width="56dp" android:layout_height="56dp" app:cardBackgroundColor="#E57373" app:cardCornerRadius="16dp" app:cardElevation="0dp">
+                <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:padding="12dp" android:src="@android:drawable/ic_btn_speak_now" app:tint="#FFFFFF"/>
+            </com.google.android.material.card.MaterialCardView>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Ghi bằng giọng nói" android:textColor="@color/white" android:textSize="10sp" android:gravity="center" android:layout_marginTop="8dp"/>
+        </LinearLayout>
+
+    </GridLayout>
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="2"
+        android:rowCount="3"
+        android:alignmentMode="alignMargins">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnMenuWater"
+            style="@style/Widget.Material3.Button.TonalButton"
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="4dp"
+            android:text="Uống nước"
+            android:textColor="@color/white"
+            app:backgroundTint="#251540"
+            app:icon="@android:drawable/ic_menu_gallery"
+            app:cornerRadius="12dp"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnMenuRecipe"
+            style="@style/Widget.Material3.Button.TonalButton"
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="4dp"
+            android:text="Gợi ý công thức"
+            android:textColor="@color/white"
+            app:backgroundTint="#251540"
+            app:icon="@android:drawable/ic_menu_search"
+            app:cornerRadius="12dp"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnMenuActivity"
+            style="@style/Widget.Material3.Button.TonalButton"
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="4dp"
+            android:text="Ghi lại hoạt động"
+            android:textColor="@color/white"
+            app:backgroundTint="#251540"
+            app:icon="@android:drawable/ic_menu_directions"
+            app:cornerRadius="12dp"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnMenuWeight"
+            style="@style/Widget.Material3.Button.TonalButton"
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="4dp"
+            android:text="Cân nặng"
+            android:textColor="@color/white"
+            app:backgroundTint="#251540"
+            app:icon="@android:drawable/ic_menu_myplaces"
+            app:cornerRadius="12dp"/>
+
+    </GridLayout>
+
+    <ImageButton
+        android:id="@+id/btnCloseMenu"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="24dp"
+        android:background="@drawable/circle_purple_bg"
+        android:src="@android:drawable/ic_menu_close_clear_cancel"
+        app:tint="@color/white"/>
+
+</LinearLayout>

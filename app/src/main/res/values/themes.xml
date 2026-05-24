@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme -->
+    <style name="Base.Theme.BTL" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#A06AF9</item>
+        <item name="colorPrimaryVariant">#7C4DFF</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:windowBackground">#0F011E</item>
+        <item name="android:statusBarColor">#0F011E</item>
+        <item name="android:navigationBarColor">#0F011E</item>
+    </style>
+
+    <style name="Theme.BTL" parent="Base.Theme.BTL" />
+
+    <!-- Wao Style Card -->
+    <style name="WaoCard" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">#1E0F35</item>
+        <item name="cardCornerRadius">24dp</item>
+        <item name="cardElevation">0dp</item>
+    </style>
+
+    <!-- Wao Purple Button -->
+    <style name="WaoButton" parent="Widget.Material3.Button">
+        <item name="backgroundTint">#A06AF9</item>
+        <item name="cornerRadius">28dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:paddingVertical">14dp</item>
+    </style>
+    <style name="BottomNavTextActive" parent="TextAppearance.AppCompat.Caption">
+        <item name="android:textSize">11sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="BottomNavTextInactive" parent="TextAppearance.AppCompat.Caption">
+        <item name="android:textSize">10sp</item>
+    </style>
+
+
+    <!-- Shape Appearance cho ảnh bo góc -->
+    <style name="ShapeAppearanceOverlay.App.CornerSize12" parent="ShapeAppearance.Material3.Corner.Small">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+
+</resources>

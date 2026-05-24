@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0F011E">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Header: Avatar + Xin chào -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp">
+
+            <ImageView
+                android:id="@+id/ivUserAvatar"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:src="@drawable/ic_profile"
+                android:background="@drawable/circle_purple_bg"
+                android:padding="8dp" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="12dp"
+                android:orientation="vertical">
+                <TextView android:id="@+id/tvGreeting" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Xin chào," android:textColor="#B0BEC5" android:textSize="13sp" />
+                <TextView android:id="@+id/tvUserName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Người dùng" android:textColor="#FFFFFF" android:textSize="17sp" android:textStyle="bold" />
+            </LinearLayout>
+
+            <TextView android:id="@+id/tvHomeDateHeader" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="HÔM NAY" android:textColor="#A06AF9" android:textStyle="bold" android:textSize="12sp" />
+        </LinearLayout>
+
+        <!-- Calorie Target -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Mục tiêu calo" android:textColor="#FFFFFF" android:textSize="16sp" android:textStyle="bold" android:layout_marginBottom="14dp"/>
+
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="20dp">
+            <com.google.android.material.progressindicator.CircularProgressIndicator
+                android:id="@+id/homeCaloriesProgress" android:layout_width="160dp" android:layout_height="160dp" android:layout_centerHorizontal="true"
+                app:indicatorSize="160dp" app:trackThickness="10dp" app:indicatorColor="#A06AF9" app:trackColor="#251540" android:progress="0" />
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:gravity="center" android:orientation="vertical">
+                <TextView android:id="@+id/tvHomeRemainingCalories" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1580" android:textColor="#FFFFFF" android:textSize="32sp" android:textStyle="bold" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Calo còn lại" android:textColor="#BDBDBD" android:textSize="11sp" />
+            </LinearLayout>
+        </RelativeLayout>
+
+        <!-- Target -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:weightSum="3" android:layout_marginBottom="20dp">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:orientation="vertical">
+                <TextView android:id="@+id/tvTargetVal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1580" android:textColor="#FFFFFF" android:textStyle="bold" android:textSize="16sp"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Mục tiêu" android:textColor="#BDBDBD" android:textSize="10sp"/>
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:orientation="vertical">
+                <TextView android:id="@+id/tvIntakeVal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:textColor="#FFFFFF" android:textStyle="bold" android:textSize="16sp"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Đã nạp" android:textColor="#BDBDBD" android:textSize="10sp"/>
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:orientation="vertical">
+                <TextView android:id="@+id/tvExerciseVal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:textColor="#FFFFFF" android:textStyle="bold" android:textSize="16sp"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Tập luyện" android:textColor="#BDBDBD" android:textSize="10sp"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Macros -->
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/WaoCard" android:layout_marginBottom="14dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="14dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:weightSum="3">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Đạm" android:textColor="#FF5252" android:textSize="10sp" android:gravity="center"/>
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Carbs" android:textColor="#448AFF" android:textSize="10sp" android:gravity="center"/>
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Béo" android:textColor="#FFD740" android:textSize="10sp" android:gravity="center"/>
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:weightSum="3" android:layout_marginTop="6dp">
+                    <com.google.android.material.progressindicator.LinearProgressIndicator android:id="@+id/barProtein" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" app:indicatorColor="#FF5252" android:layout_marginEnd="4dp" android:progress="0" app:trackThickness="6dp"/>
+                    <com.google.android.material.progressindicator.LinearProgressIndicator android:id="@+id/barCarbs" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" app:indicatorColor="#448AFF" android:layout_marginHorizontal="2dp" android:progress="0" app:trackThickness="6dp"/>
+                    <com.google.android.material.progressindicator.LinearProgressIndicator android:id="@+id/barFat" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" app:indicatorColor="#FFD740" android:layout_marginStart="4dp" android:progress="0" app:trackThickness="6dp"/>
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:weightSum="3" android:layout_marginTop="4dp">
+                    <TextView android:id="@+id/tvProteinStat" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="0/79g" android:textColor="#FFFFFF" android:textSize="10sp" android:gravity="center"/>
+                    <TextView android:id="@+id/tvCarbsStat" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="0/198g" android:textColor="#FFFFFF" android:textSize="10sp" android:gravity="center"/>
+                    <TextView android:id="@+id/tvFatStat" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="0/53g" android:textColor="#FFFFFF" android:textSize="10sp" android:gravity="center"/>
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- AI Analysis -->
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/WaoCard" android:layout_marginBottom="14dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="14dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🤖 HaUI AI" android:textColor="#A06AF9" android:textSize="13sp" android:textStyle="bold"/>
+                <TextView android:id="@+id/tvHomeAIAnalysis" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="Đang phân tích..." android:textColor="#BDBDBD" android:textSize="12sp"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- ========== MINIGAME: ĐOÁN CALO ========== -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/WaoCard"
+            android:layout_marginBottom="14dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:layout_marginBottom="10dp">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="🎮 Đoán Calo" android:textColor="#FFD740" android:textSize="15sp" android:textStyle="bold" />
+                    <TextView android:id="@+id/tvGameScore" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🏆 0" android:textColor="#81C784" android:textSize="13sp" android:textStyle="bold" />
+                </LinearLayout>
+                <TextView android:id="@+id/tvGameQuestion" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Món này bao nhiêu calo?" android:textColor="#FFFFFF" android:textSize="16sp" android:textStyle="bold" android:gravity="center" android:layout_marginBottom="12dp" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center" android:layout_marginBottom="10dp">
+                    <com.google.android.material.button.MaterialButton android:id="@+id/btnAnswer1" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:layout_marginEnd="4dp" android:text="150" android:textSize="13sp" app:backgroundTint="#251540" android:textColor="#FFFFFF" app:cornerRadius="12dp" app:strokeColor="#A06AF9" app:strokeWidth="1dp" />
+                    <com.google.android.material.button.MaterialButton android:id="@+id/btnAnswer2" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:layout_marginHorizontal="2dp" android:text="250" android:textSize="13sp" app:backgroundTint="#251540" android:textColor="#FFFFFF" app:cornerRadius="12dp" app:strokeColor="#A06AF9" app:strokeWidth="1dp" />
+                    <com.google.android.material.button.MaterialButton android:id="@+id/btnAnswer3" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:layout_marginStart="4dp" android:text="350" android:textSize="13sp" app:backgroundTint="#251540" android:textColor="#FFFFFF" app:cornerRadius="12dp" app:strokeColor="#A06AF9" app:strokeWidth="1dp" />
+                </LinearLayout>
+                <TextView android:id="@+id/tvGameResult" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:textSize="13sp" android:gravity="center" android:padding="6dp" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/btnNewGame" android:layout_width="wrap_content" android:layout_height="32dp" android:layout_gravity="center" android:text="🔄 Câu hỏi mới" android:textSize="11sp" android:textColor="#FFD740" app:backgroundTint="@android:color/transparent" app:strokeColor="#FFD740" app:strokeWidth="1dp" app:cornerRadius="16dp" android:visibility="gone" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Steps + Water -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:weightSum="2" android:layout_marginBottom="16dp">
+            <com.google.android.material.card.MaterialCardView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" style="@style/WaoCard" android:layout_marginEnd="6dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="12dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🚶 Bước chân" android:textColor="#FFFFFF" android:textStyle="bold" android:textSize="12sp"/>
+                    <TextView android:id="@+id/tvSteps" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0 / 3000" android:textColor="#BDBDBD" android:textSize="11sp" android:layout_marginTop="6dp"/>
+                    <com.google.android.material.progressindicator.LinearProgressIndicator android:id="@+id/stepsProgress" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" app:trackThickness="4dp" app:indicatorColor="#A06AF9" android:progress="0"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" style="@style/WaoCard" android:layout_marginStart="6dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="12dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="💧 Nước" android:textColor="#FFFFFF" android:textStyle="bold" android:textSize="12sp"/>
+                    <TextView android:id="@+id/tvWaterCount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0 / 2000 ml" android:textColor="#64B5F6" android:textSize="11sp" android:layout_marginTop="6dp"/>
+                    <com.google.android.material.progressindicator.LinearProgressIndicator android:id="@+id/waterProgress" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" app:trackThickness="4dp" app:indicatorColor="#64B5F6" android:progress="0"/>
+                    <com.google.android.material.button.MaterialButton android:id="@+id/btnAddWater" style="@style/Widget.Material3.Button.TonalButton" android:layout_width="match_parent" android:layout_height="28dp" android:layout_marginTop="6dp" android:text="+250ml" android:textSize="9sp" android:padding="0dp"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

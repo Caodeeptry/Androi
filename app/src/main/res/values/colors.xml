@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="wao_primary">#9C27B0</color>
+    <color name="wao_primary_light">#E1BEE7</color>
+    <color name="wao_dark_bg">#121212</color>
+    <color name="wao_card_bg">#1E1E1E</color>
+    <color name="wao_text_gray">#BDBDBD</color>
+    <color name="wao_accent_orange">#FF9800</color>
+    <color name="wao_accent_blue">#2196F3</color>
+    <color name="wao_accent_red">#F44336</color>
+    <color name="wao_accent_green">#4CAF50</color>
+</resources>
